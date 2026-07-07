@@ -1,0 +1,43 @@
+Which product sold the most? 
+output             
+
+╭─────────┬───────────╮
+│ Product │ TotalSold │
+╞═════════╪═══════════╡
+│ Chair   │       562 │
+│ Printer │       542 │
+│ Laptop  │       535 │
+│ Desk    │       508 │
+│ Tablet  │       497 │
+│ Monitor │       480 │
+│ Phone   │       411 │
+╰─────────┴───────────╯
+
+
+
+Which product generated greatest revenue? 
+output
+
+   ...> │ Product │      Revenue       │
+   ...> ╞═════════╪════════════════════╡
+   ...> │ Chair   │          195620.11 │
+   ...> │ Printer │ 195612.61000000002 │
+   ...> │ Laptop  │          192126.56 │
+   ...> │ Tablet  │          186568.95 │
+   ...> │ Monitor │          175651.41 │
+   ...> │ Desk    │          167459.93 │
+   ...> │ Phone   │          151722.39      
+
+
+
+the top 5 most expensive orders?
+output
+
+╭───────────┬────────────┬─────────┬────────────╮
+│  OrderID  │ CustomerID │ Product │ TotalPrice │
+╞═══════════╪════════════╪═════════╪════════════╡
+│ ORD200789 │ C57276     │ Tablet  │     3456.4 │
+│ ORD201122 │ C38840     │ Monitor │    3390.95 │
+│ ORD200632 │ C67260     │ Laptop  │     3390.8 │
+│ ORD200469 │ C13877     │ Chair   │     3384.9 │
+│ ORD200328 │ C18404     │ Tablet  │     3370.2 │
